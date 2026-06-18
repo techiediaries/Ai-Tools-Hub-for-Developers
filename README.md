@@ -19,3 +19,5 @@ These tools are designed to assist developers at every stage of the development 
 ## Database Design Tools
 
 ## Code Generation Tools
+
+- [Roblox GUI Maker](https://robloxguimaker.dev/) - Free AI-assisted Roblox Studio GUI planner for ScreenGui layouts, HUDs, menus, and Lua UI starter-code ideas.

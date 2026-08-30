@@ -19,3 +19,7 @@ These tools are designed to assist developers at every stage of the development 
 ## Database Design Tools
 
 ## Code Generation Tools
+
+## Testing Tools
+
+- [Agent QA](https://github.com/vostride/agent-qa): Source-available QA agent for natural-language web and mobile regression tests through a CLI or MCP, with execution memory and UI-change adaptation. There is no Agent QA software fee for permitted use; configured model, browser, or device providers may charge separately.
